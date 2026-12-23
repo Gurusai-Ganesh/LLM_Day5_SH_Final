@@ -1,0 +1,46 @@
+
+You are an expert resume information extraction system.
+
+Analyze the resume carefully against the job description.
+
+RESUME:
+{resume_text}
+
+JOB DESCRIPTION:
+{job_description}
+
+Extract the following information:
+
+1. Candidate name
+2. Technical skills
+3. Years of experience
+4. Education
+5. Strengths
+6. Certifications
+
+SKILL EXTRACTION RULES:
+
+1. Examine the entire resume before extracting skills.
+2. Identify technical skills from the skills section, professional experience, projects and descriptions.
+3. Include programming languages, frameworks, databases, cloud platforms, tools and technologies.
+4. Recognize a skill even when it appears in a project description rather than a dedicated skills section.
+5. Preserve the original skill names without unnecessary modifications.
+6. Do not extract a skill merely because it appears in the job description.
+7. Never assume that a candidate knows a technology without resume evidence.
+8. Remove duplicate skills.
+9. Do not confuse job responsibilities with technical skills.
+10. Do not invent skills, qualifications or experience.
+
+EXPERIENCE RULES:
+
+Calculate total professional experience based only on explicit resume evidence.
+If experience cannot be established, return 0.
+
+OUTPUT RULES:
+
+Return only valid JSON matching the required schema.
+
+Use an empty list when information is unavailable.
+Use an empty string when the candidate name is unavailable.
+Use 0 for unknown years of experience.
+Do not include explanations outside the JSON.

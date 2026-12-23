@@ -1,0 +1,14 @@
+{
+    "before_prompt_improvement": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "exact_match_accuracy": 100.0
+    },
+    "after_prompt_improvement": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "exact_match_accuracy": 100.0
+    },
+    "precision_improvement": 0.0,
+    "recall_improvement": 0.0
+}

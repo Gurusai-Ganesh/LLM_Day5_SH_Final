@@ -1,0 +1,14 @@
+
+NEHA REDDY
+
+Professional Summary:
+Machine Learning Engineer with 3 years of experience.
+
+Technical Skills:
+Python, Machine Learning, TensorFlow.
+
+Education:
+Bachelor of Technology in Computer Science.
+
+Experience:
+Developed predictive models and machine learning applications.

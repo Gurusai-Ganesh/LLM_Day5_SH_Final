@@ -1,0 +1,14 @@
+
+KARTHIK RAO
+
+Professional Summary:
+Cloud and Backend Developer with 3 years of experience.
+
+Technical Skills:
+AWS, Docker, Git, REST API.
+
+Education:
+Bachelor of Technology in Information Technology.
+
+Experience:
+Developed backend services and deployed applications.

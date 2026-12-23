@@ -1,0 +1,205 @@
+{
+    "total_resumes": 8,
+    "true_positive": 27,
+    "false_positive": 0,
+    "false_negative": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "exact_match_accuracy": 100.0,
+    "average_score_difference": 0,
+    "results": [
+        {
+            "filename": "resume_01.txt",
+            "expected_skills": [
+                "Python",
+                "MySQL",
+                "Django"
+            ],
+            "extracted_skills_run_1": [
+                "Python",
+                "MySQL",
+                "Django"
+            ],
+            "extracted_skills_run_2": [
+                "Python",
+                "MySQL",
+                "Django"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_02.txt",
+            "expected_skills": [
+                "Java",
+                "SQL",
+                "PostgreSQL"
+            ],
+            "extracted_skills_run_1": [
+                "Java",
+                "SQL",
+                "PostgreSQL"
+            ],
+            "extracted_skills_run_2": [
+                "Java",
+                "SQL",
+                "PostgreSQL"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_03.txt",
+            "expected_skills": [
+                "JavaScript",
+                "React",
+                "HTML",
+                "CSS"
+            ],
+            "extracted_skills_run_1": [
+                "JavaScript",
+                "React",
+                "HTML",
+                "CSS"
+            ],
+            "extracted_skills_run_2": [
+                "JavaScript",
+                "React",
+                "HTML",
+                "CSS"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_04.txt",
+            "expected_skills": [
+                "Python",
+                "Machine Learning",
+                "TensorFlow"
+            ],
+            "extracted_skills_run_1": [
+                "Python",
+                "Machine Learning",
+                "TensorFlow"
+            ],
+            "extracted_skills_run_2": [
+                "Python",
+                "Machine Learning",
+                "TensorFlow"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_05.txt",
+            "expected_skills": [
+                "Power BI",
+                "Tableau",
+                "Excel"
+            ],
+            "extracted_skills_run_1": [
+                "Power BI",
+                "Tableau",
+                "Excel"
+            ],
+            "extracted_skills_run_2": [
+                "Power BI",
+                "Tableau",
+                "Excel"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_06.txt",
+            "expected_skills": [
+                "AWS",
+                "Docker",
+                "Git",
+                "REST API"
+            ],
+            "extracted_skills_run_1": [
+                "AWS",
+                "Docker",
+                "Git",
+                "REST API"
+            ],
+            "extracted_skills_run_2": [
+                "AWS",
+                "Docker",
+                "Git",
+                "REST API"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_07.txt",
+            "expected_skills": [
+                "C++",
+                "Java",
+                "SQL"
+            ],
+            "extracted_skills_run_1": [
+                "C++",
+                "Java",
+                "SQL"
+            ],
+            "extracted_skills_run_2": [
+                "C++",
+                "Java",
+                "SQL"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        },
+        {
+            "filename": "resume_08.txt",
+            "expected_skills": [
+                "FastAPI",
+                "Python",
+                "PostgreSQL",
+                "MongoDB"
+            ],
+            "extracted_skills_run_1": [
+                "FastAPI",
+                "Python",
+                "PostgreSQL",
+                "MongoDB"
+            ],
+            "extracted_skills_run_2": [
+                "FastAPI",
+                "Python",
+                "PostgreSQL",
+                "MongoDB"
+            ],
+            "score_run_1": 100,
+            "score_run_2": 100,
+            "score_difference": 0,
+            "precision": 1.0,
+            "recall": 1.0
+        }
+    ]
+}

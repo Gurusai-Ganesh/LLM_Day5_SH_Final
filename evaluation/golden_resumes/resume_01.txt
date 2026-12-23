@@ -1,0 +1,14 @@
+
+ARUN KUMAR
+
+Professional Summary:
+Python Developer with 2 years of experience in backend development.
+
+Technical Skills:
+Python, MySQL, Django.
+
+Education:
+Bachelor of Computer Applications.
+
+Experience:
+Worked on web application development and database management.

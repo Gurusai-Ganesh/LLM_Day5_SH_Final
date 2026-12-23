@@ -1,0 +1,22 @@
+
+Analyze the following resume against the job description.
+
+Resume:
+{resume_text}
+
+Job Description:
+{job_description}
+
+Extract the following information:
+
+1. Candidate name
+2. Skills
+3. Years of experience
+4. Education
+5. Strengths
+6. Certifications
+
+Return only valid JSON.
+Do not invent information.
+Use an empty list when information is unavailable.
+Use 0 for unknown years of experience.

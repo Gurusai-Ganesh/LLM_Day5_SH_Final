@@ -1,0 +1,27 @@
+
+{
+    "resume_01.txt": {
+        "expected_skills": ["Python", "MySQL", "Django"]
+    },
+    "resume_02.txt": {
+        "expected_skills": ["Java", "SQL", "PostgreSQL"]
+    },
+    "resume_03.txt": {
+        "expected_skills": ["JavaScript", "React", "HTML", "CSS"]
+    },
+    "resume_04.txt": {
+        "expected_skills": ["Python", "Machine Learning", "TensorFlow"]
+    },
+    "resume_05.txt": {
+        "expected_skills": ["Power BI", "Tableau", "Excel"]
+    },
+    "resume_06.txt": {
+        "expected_skills": ["AWS", "Docker", "Git", "REST API"]
+    },
+    "resume_07.txt": {
+        "expected_skills": ["C++", "Java", "SQL"]
+    },
+    "resume_08.txt": {
+        "expected_skills": ["FastAPI", "Python", "PostgreSQL", "MongoDB"]
+    }
+}

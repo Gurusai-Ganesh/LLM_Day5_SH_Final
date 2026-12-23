@@ -1,0 +1,14 @@
+
+DIVYA SAI
+
+Professional Summary:
+Backend Developer with 2 years of experience.
+
+Technical Skills:
+FastAPI, Python, PostgreSQL, MongoDB.
+
+Education:
+Bachelor of Computer Applications.
+
+Experience:
+Built REST-based backend applications and database integrations.
